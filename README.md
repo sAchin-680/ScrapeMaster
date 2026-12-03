@@ -51,6 +51,7 @@
 - [Deployment](#deployment)
 - [Contributing](#contributing)
 - [Legal](#legal)
+- [License](#license)
 
 ## Why ScrapeMaster
 
@@ -244,3 +245,7 @@ Available scripts: `dev` · `build` · `start` · `lint` · `typecheck` · `test
 ## Legal
 
 ScrapeMaster is not affiliated with any retailer. Store names and logos belong to their owners. Retailer terms may restrict automated access even where robots.txt allows it, so review them before operating a public deployment, and prefer official feeds where they exist. See [Privacy](app/privacy/page.tsx) and [Terms](app/terms/page.tsx).
+
+## License
+
+Released under the [MIT License](LICENSE).
